@@ -30341,30 +30341,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2750895881624523696, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
-      propertyPath: m_Parameters.colorGradient.atime0
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750895881624523696, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
-      propertyPath: m_Parameters.colorGradient.atime1
-      value: 48959
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750895881624523696, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
-      propertyPath: m_Parameters.colorGradient.ctime0
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750895881624523696, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
-      propertyPath: m_Parameters.colorGradient.key0.a
-      value: 0.015686275
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750895881624523696, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
-      propertyPath: m_Parameters.colorGradient.key1.a
-      value: 0.29411766
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750895881624523696, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
-      propertyPath: m_Parameters.colorGradient.m_Mode
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 2969310267708738317, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 53
@@ -30408,10 +30384,6 @@ PrefabInstance:
     - target: {fileID: 3093097229804640460, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
       propertyPath: m_Name
       value: Enemi_Flyer
-      objectReference: {fileID: 0}
-    - target: {fileID: 4936118986717366152, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6615994351737577605, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
       propertyPath: _data._json
