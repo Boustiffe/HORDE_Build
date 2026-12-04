@@ -28,6 +28,19 @@ PrefabInstance:
       propertyPath: m_Name
       value: Flyer_Cadaver Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 4830952526983681053, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: _data._json
+      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"feet","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4830952526983681053, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: _data._objectReferences.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4830952526983681053, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: '_data._objectReferences.Array.data[0]'
+      value: 
+      objectReference: {fileID: 3180785256084857571}
     - target: {fileID: 5918066911672769603, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: m_Size.x
       value: 0.37418222
@@ -60,6 +73,18 @@ PrefabInstance:
       propertyPath: m_WasSpriteAssigned
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8042447314506374960, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: _data._json
+      value: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8042447314506374960, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: _data._objectReferences.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8042447314506374960, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: '_data._objectReferences.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 95242c57b6da81343b02917497dcb65e, type: 2}
     - target: {fileID: 8333201482665713652, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -103,54 +128,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3466813296720514507, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
-      insertIndex: 1
-      addedObject: {fileID: -3081689767593645597}
-    - targetCorrespondingSourceObject: {fileID: 3466813296720514507, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4533328128635740335}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
 --- !u!1 &3180785256084857571 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6363806134226156956, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
   m_PrefabInstance: {fileID: 8391521809660157823}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &4929248012051157684 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3466813296720514507, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
-  m_PrefabInstance: {fileID: 8391521809660157823}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &-3081689767593645597
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4929248012051157684}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"feet","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences:
-    - {fileID: 3180785256084857571}
---- !u!114 &4533328128635740335
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4929248012051157684}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
-  _data:
-    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
-    _objectReferences:
-    - {fileID: 11400000, guid: 95242c57b6da81343b02917497dcb65e, type: 2}
