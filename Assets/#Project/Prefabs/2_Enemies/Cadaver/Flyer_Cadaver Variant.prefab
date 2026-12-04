@@ -28,9 +28,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Flyer_Cadaver Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 4361345530043928616, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: m_Mass
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4361345530043928616, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: m_Constraints
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4361345530043928616, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
+      propertyPath: m_GravityScale
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4830952526983681053, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: _data._json
       value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"feet","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"forceDirection","value":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"},"typeHandle":{"Identification":"UnityEngine.Vector2,
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     - target: {fileID: 4830952526983681053, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
@@ -43,11 +56,11 @@ PrefabInstance:
       objectReference: {fileID: 3180785256084857571}
     - target: {fileID: 5918066911672769603, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: m_Size.x
-      value: 0.37418222
+      value: 0.17228374
       objectReference: {fileID: 0}
     - target: {fileID: 5918066911672769603, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: m_Size.y
-      value: 0.1069794
+      value: 0.025792718
       objectReference: {fileID: 0}
     - target: {fileID: 5918066911672769603, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: m_Enabled
@@ -55,11 +68,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5918066911672769603, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: m_Offset.x
-      value: 0.00351578
+      value: 0.015800606
       objectReference: {fileID: 0}
     - target: {fileID: 5918066911672769603, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: m_Offset.y
-      value: -0.2707188
+      value: -0.28567427
       objectReference: {fileID: 0}
     - target: {fileID: 6084175209396679066, guid: bb236eede6207a44ba6d7ca7c449cf1c, type: 3}
       propertyPath: m_IsActive
