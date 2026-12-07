@@ -348,6 +348,7 @@ Transform:
   - {fileID: 3521019611697325547}
   - {fileID: 6554209749739837348}
   - {fileID: 1225785337342068743}
+  - {fileID: 118834894699898129}
   - {fileID: 2873388263457260210}
   - {fileID: 2521303973196077162}
   m_Father: {fileID: 0}
@@ -482,6 +483,7 @@ MonoBehaviour:
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"dieChecker","value":{"$content":8,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"sprite","value":{"$content":9,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"bleeder","value":{"$content":10,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
     _objectReferences:
     - {fileID: 4022984783873265388}
@@ -494,6 +496,7 @@ MonoBehaviour:
     - {fileID: 232601665834691961}
     - {fileID: 1503932542806284858}
     - {fileID: 7316567690209733573}
+    - {fileID: 6779274350400686073}
 --- !u!114 &5588541756196838967
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1338,3 +1341,70 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!1001 &45275432107108627
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8798166677369399742}
+    m_Modifications:
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -88
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6824092364110769898, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+      propertyPath: m_Name
+      value: Bleeder
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+--- !u!4 &118834894699898129 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 74017434763906050, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+  m_PrefabInstance: {fileID: 45275432107108627}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6779274350400686073 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6824092364110769898, guid: 47c3c6e1974803a4897193c98bf3184d, type: 3}
+  m_PrefabInstance: {fileID: 45275432107108627}
+  m_PrefabAsset: {fileID: 0}
