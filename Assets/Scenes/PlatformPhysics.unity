@@ -119,63 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &20169926
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 46.138508
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 5.4037876
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 563466967721230475, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4929248012051157684, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
-      propertyPath: m_Name
-      value: Flyer_Cadaver Variant
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 7e4da9c1ec821a14dab750f65fee2755, type: 3}
 --- !u!1 &22289302
 GameObject:
   m_ObjectHideFlags: 0
@@ -2787,7 +2730,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5.625
+  orthographic size: 3.75
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -12876,7 +12819,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1382312146867928119, guid: 30d961ab075f7db4d83d55282800e2d4, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2758849262373758072, guid: 30d961ab075f7db4d83d55282800e2d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -31640,10 +31583,6 @@ PrefabInstance:
       propertyPath: '_data._objectReferences.Array.data[10]'
       value: 
       objectReference: {fileID: 3679829658739545464, guid: e43a0a1af66602c44865d25f8ebdd702, type: 3}
-    - target: {fileID: 8936797343527761467, guid: 936e8cce6de9e2c4a80cc0ca8d14a84f, type: 3}
-      propertyPath: m_IsTrigger
-      value: 1
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -33044,7 +32983,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6269279323834990733, guid: 428ac6c06b26f4245b0848f0b5e3ec26, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8629109892264633058, guid: 428ac6c06b26f4245b0848f0b5e3ec26, type: 3}
       propertyPath: m_IsActive
@@ -33192,6 +33131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemi_Spitter
       objectReference: {fileID: 0}
+    - target: {fileID: 3840064938112481922, guid: df0bb51fe6d1d054f8c458967f6fb22f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8798166677369399742, guid: df0bb51fe6d1d054f8c458967f6fb22f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 88
@@ -33264,4 +33207,3 @@ SceneRoots:
   - {fileID: 913906150}
   - {fileID: 395324656}
   - {fileID: 134963923}
-  - {fileID: 20169926}
