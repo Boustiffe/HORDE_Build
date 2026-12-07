@@ -273,7 +273,7 @@ CapsuleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: -0.0014839172, y: -0.06710245}
   m_Size: {x: 0.33091736, y: 0.46737072}
-  m_Direction: 0
+  m_Direction: 1
 --- !u!95 &8955069343244467054
 Animator:
   serializedVersion: 7
@@ -856,7 +856,7 @@ CapsuleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: -0.0014839172, y: -0.06710245}
   m_Size: {x: 0.33091736, y: 0.46737072}
-  m_Direction: 0
+  m_Direction: 1
 --- !u!1 &5693362057796746888
 GameObject:
   m_ObjectHideFlags: 0
