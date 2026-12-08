@@ -52,12 +52,22 @@ MonoBehaviour:
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"bloodFXRemanentList","value":{"$content":[2,3],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"bloodFXListTiny","value":{"$content":[4,5],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"bloodFXRemanentListTiny","value":{"$content":[6,7],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
     _objectReferences:
     - {fileID: 8867210851813918766, guid: 7ab3ce42dccb2b145b27ce0b528185ed, type: 3}
     - {fileID: 2747015141959702638, guid: c5ce897c87bb7944888dabe4345d1f7b, type: 3}
     - {fileID: 6103581313671531725, guid: fe684f2b7f7f29546b3effa4e6fbe81c, type: 3}
     - {fileID: 8242468652817441661, guid: b47cb0a584ba9f247b8d3045ca811a4b, type: 3}
+    - {fileID: 1296510967279839556, guid: 5212ff3be05a22b4289e363b73e80e9c, type: 3}
+    - {fileID: 8471443630682860290, guid: e8ef44b7deda07d4db44b81e296df37e, type: 3}
+    - {fileID: 6679264796465163932, guid: c13c356793566574e9930cfb8e2e5a4a, type: 3}
+    - {fileID: 1213567036585823190, guid: 004af2858965b7e4f813b99a3898ec7a, type: 3}
 --- !u!114 &8514705436316247136
 MonoBehaviour:
   m_ObjectHideFlags: 0
