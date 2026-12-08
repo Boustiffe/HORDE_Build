@@ -32998,7 +32998,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8629109892264633058, guid: 428ac6c06b26f4245b0848f0b5e3ec26, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8656152757625957535, guid: 428ac6c06b26f4245b0848f0b5e3ec26, type: 3}
       propertyPath: m_LocalPosition.x
@@ -33219,7 +33219,7 @@ SceneRoots:
   - {fileID: 1647552853}
   - {fileID: 6733584978536833512}
   - {fileID: 7492235366176863209}
+  - {fileID: 1123726538}
   - {fileID: 1196084176}
   - {fileID: 913906150}
   - {fileID: 395324656}
-  - {fileID: 1123726538}
