@@ -325,7 +325,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Offset.x
-    path: Colliders/Feets
+    path: Colliders/Cr_Feets
     classID: 61
     script: {fileID: 0}
     flags: 0
@@ -391,7 +391,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Size.x
-    path: Colliders/Feets
+    path: Colliders/Cr_Feets
     classID: 61
     script: {fileID: 0}
     flags: 0
@@ -421,7 +421,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Colliders/Head
+    path: Colliders/Cr_Head
     classID: 1
     script: {fileID: 0}
     flags: 0
@@ -493,7 +493,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 1483437971
+      path: 2544006903
       attribute: 413499720
       script: {fileID: 0}
       typeID: 61
@@ -502,7 +502,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 1483437971
+      path: 2544006903
       attribute: 4197328169
       script: {fileID: 0}
       typeID: 61
@@ -511,7 +511,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 2505396283
+      path: 3871452429
       attribute: 2086281974
       script: {fileID: 0}
       typeID: 1
@@ -866,7 +866,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Offset.x
-    path: Colliders/Feets
+    path: Colliders/Cr_Feets
     classID: 61
     script: {fileID: 0}
     flags: 0
@@ -932,7 +932,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Size.x
-    path: Colliders/Feets
+    path: Colliders/Cr_Feets
     classID: 61
     script: {fileID: 0}
     flags: 0
@@ -962,7 +962,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Colliders/Head
+    path: Colliders/Cr_Head
     classID: 1
     script: {fileID: 0}
     flags: 0
