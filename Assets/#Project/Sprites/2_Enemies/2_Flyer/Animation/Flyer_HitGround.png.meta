@@ -1,25 +1,34 @@
 fileFormatVersion: 2
-guid: e3069eb58bec54d48ae923432c037ecd
+guid: 0c8c78ebe413d1c42ae8ef0c92f2fe86
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1868936678690230185
-    second: Flyer_HitGround_0
+      213: -1378534820946435978
+    second: Flyer_HitGround 1_0
   - first:
-      213: 6666147271590458829
-    second: Flyer_HitGround_1
+      213: 2054715474864241169
+    second: Flyer_HitGround 1_1
   - first:
-      213: -8901807054883507195
-    second: Flyer_HitGround_2
+      213: -6099519718917399823
+    second: Flyer_HitGround 1_2
   - first:
-      213: 5822968529535944838
-    second: Flyer_HitGround_3
+      213: 6441801898504444138
+    second: Flyer_HitGround 1_3
   - first:
-      213: 2282089079558483188
-    second: Flyer_HitGround_4
+      213: 5043493898172528168
+    second: Flyer_HitGround 1_4
   - first:
-      213: 1367313919752283414
-    second: Flyer_HitGround_5
+      213: -2287555186883162277
+    second: Flyer_HitGround 1_5
+  - first:
+      213: 5821701730299301120
+    second: Flyer_HitGround 1_6
+  - first:
+      213: 1443594584117813079
+    second: Flyer_HitGround 1_7
+  - first:
+      213: 6625466999254066729
+    second: Flyer_HitGround 1_8
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,14 +124,14 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Flyer_HitGround_0
+      name: Flyer_HitGround 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 32
         height: 32
-      alignment: 9
+      alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -130,21 +139,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 75078f62ef33016e0800000000000000
-      internalID: -1868936678690230185
+      spriteID: 6702bf652e57edce0800000000000000
+      internalID: -1378534820946435978
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_HitGround_1
+      name: Flyer_HitGround 1_1
       rect:
         serializedVersion: 2
         x: 32
         y: 0
         width: 32
         height: 32
-      alignment: 9
+      alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -152,21 +161,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dc5b69fef99e28c50800000000000000
-      internalID: 6666147271590458829
+      spriteID: 11af7c986d0d38c10800000000000000
+      internalID: 2054715474864241169
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_HitGround_2
+      name: Flyer_HitGround 1_2
       rect:
         serializedVersion: 2
         x: 64
         y: 0
         width: 32
         height: 32
-      alignment: 9
+      alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -174,21 +183,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5043a9ab5ad667480800000000000000
-      internalID: -8901807054883507195
+      spriteID: 1fa107dd1272a5ba0800000000000000
+      internalID: -6099519718917399823
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_HitGround_3
+      name: Flyer_HitGround 1_3
       rect:
         serializedVersion: 2
         x: 96
         y: 0
         width: 32
         height: 32
-      alignment: 9
+      alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -196,21 +205,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 688c445b6075fc050800000000000000
-      internalID: 5822968529535944838
+      spriteID: ae85bc152b0e56950800000000000000
+      internalID: 6441801898504444138
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_HitGround_4
+      name: Flyer_HitGround 1_4
       rect:
         serializedVersion: 2
         x: 128
         y: 0
         width: 32
         height: 32
-      alignment: 9
+      alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -218,14 +227,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4fca1e44deb9baf10800000000000000
-      internalID: 2282089079558483188
+      spriteID: 8267c639af61ef540800000000000000
+      internalID: 5043493898172528168
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_HitGround_5
+      name: Flyer_HitGround 1_5
       rect:
         serializedVersion: 2
         x: 160
@@ -240,8 +249,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 615284304cca9f210800000000000000
-      internalID: 1367313919752283414
+      spriteID: b5f0ab17da8f040e0800000000000000
+      internalID: -2287555186883162277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flyer_HitGround 1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d44c601e6dac050800000000000000
+      internalID: 5821701730299301120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flyer_HitGround 1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f150230ada80410800000000000000
+      internalID: 1443594584117813079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flyer_HitGround 1_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926ac91f12362fb50800000000000000
+      internalID: 6625466999254066729
       vertices: []
       indices: 
       edges: []
@@ -250,7 +325,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 651b09fa9465914468ef3ed25ca9d99a
+    spriteID: e2925f4e8d8ab7549a6b4f2a431511df
     internalID: 0
     vertices: []
     indices: 
@@ -260,14 +335,17 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":9.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Flyer_HitGround_0: -1868936678690230185
-      Flyer_HitGround_1: 6666147271590458829
-      Flyer_HitGround_2: -8901807054883507195
-      Flyer_HitGround_3: 5822968529535944838
-      Flyer_HitGround_4: 2282089079558483188
-      Flyer_HitGround_5: 1367313919752283414
+      Flyer_HitGround 1_0: -1378534820946435978
+      Flyer_HitGround 1_1: 2054715474864241169
+      Flyer_HitGround 1_2: -6099519718917399823
+      Flyer_HitGround 1_3: 6441801898504444138
+      Flyer_HitGround 1_4: 5043493898172528168
+      Flyer_HitGround 1_5: -2287555186883162277
+      Flyer_HitGround 1_6: 5821701730299301120
+      Flyer_HitGround 1_7: 1443594584117813079
+      Flyer_HitGround 1_8: 6625466999254066729
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

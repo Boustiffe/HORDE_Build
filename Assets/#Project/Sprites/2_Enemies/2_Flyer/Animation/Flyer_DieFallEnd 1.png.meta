@@ -1,22 +1,22 @@
 fileFormatVersion: 2
-guid: 74f6e123119544142961b0683e665983
+guid: 2474b329b13b80340b5fac1bc37be4e6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2361727672914188301
-    second: Flyer_DieFallEnd_0
+      213: 2101137431843715528
+    second: Flyer_DieFallEnd 1_0
   - first:
-      213: 3365495973733999759
-    second: Flyer_DieFallEnd_1
+      213: 795843679634810473
+    second: Flyer_DieFallEnd 1_1
   - first:
-      213: -779330695361966503
-    second: Flyer_DieFallEnd_2
+      213: 2737258916854179278
+    second: Flyer_DieFallEnd 1_2
   - first:
-      213: -5881694168793895591
-    second: Flyer_DieFallEnd_3
+      213: 2758044373273455487
+    second: Flyer_DieFallEnd 1_3
   - first:
-      213: -6913846409441240815
-    second: Flyer_DieFallEnd_4
+      213: 7612873856397322679
+    second: Flyer_DieFallEnd 1_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -112,7 +112,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Flyer_DieFallEnd_0
+      name: Flyer_DieFallEnd 1_0
       rect:
         serializedVersion: 2
         x: 0
@@ -127,14 +127,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d0892483eca86c020800000000000000
-      internalID: 2361727672914188301
+      spriteID: 8c93259ac5db82d10800000000000000
+      internalID: 2101137431843715528
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_DieFallEnd_1
+      name: Flyer_DieFallEnd 1_1
       rect:
         serializedVersion: 2
         x: 32
@@ -149,14 +149,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f842c67c1c4a4be20800000000000000
-      internalID: 3365495973733999759
+      spriteID: 9666f5d2c976b0b00800000000000000
+      internalID: 795843679634810473
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_DieFallEnd_2
+      name: Flyer_DieFallEnd 1_2
       rect:
         serializedVersion: 2
         x: 64
@@ -171,14 +171,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 95e44649cd24f25f0800000000000000
-      internalID: -779330695361966503
+      spriteID: ec52d557b72bcf520800000000000000
+      internalID: 2737258916854179278
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_DieFallEnd_3
+      name: Flyer_DieFallEnd 1_3
       rect:
         serializedVersion: 2
         x: 96
@@ -193,14 +193,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 95dad87e056006ea0800000000000000
-      internalID: -5881694168793895591
+      spriteID: f7baab7aeba864620800000000000000
+      internalID: 2758044373273455487
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flyer_DieFallEnd_4
+      name: Flyer_DieFallEnd 1_4
       rect:
         serializedVersion: 2
         x: 128
@@ -215,8 +215,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 11915ad52551d00a0800000000000000
-      internalID: -6913846409441240815
+      spriteID: 7b9ab6a007c56a960800000000000000
+      internalID: 7612873856397322679
       vertices: []
       indices: 
       edges: []
@@ -225,7 +225,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: c57190223caf9a64ebea6789f05efdfe
+    spriteID: 03a17f713d5eb304aa81da7fc3d8001e
     internalID: 0
     vertices: []
     indices: 
@@ -237,11 +237,11 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Flyer_DieFallEnd_0: 2361727672914188301
-      Flyer_DieFallEnd_1: 3365495973733999759
-      Flyer_DieFallEnd_2: -779330695361966503
-      Flyer_DieFallEnd_3: -5881694168793895591
-      Flyer_DieFallEnd_4: -6913846409441240815
+      Flyer_DieFallEnd 1_0: 2101137431843715528
+      Flyer_DieFallEnd 1_1: 795843679634810473
+      Flyer_DieFallEnd 1_2: 2737258916854179278
+      Flyer_DieFallEnd 1_3: 2758044373273455487
+      Flyer_DieFallEnd 1_4: 7612873856397322679
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
