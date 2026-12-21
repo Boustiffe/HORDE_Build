@@ -19766,10 +19766,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bullet_SmokeBomb
       objectReference: {fileID: 0}
-    - target: {fileID: 8822199398352536105, guid: 104c1d6559e2c444abad7b16bcdce096, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
