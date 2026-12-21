@@ -22,6 +22,7 @@ TagManager:
   - GroundWall
   - SiblingDetector
   - Crawler
+  - SmokeBomb
   layers:
   - Default
   - TransparentFX
