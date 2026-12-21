@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Old/Laboratory.unity
     guid: 42efe00113d7fde47905eece8905c706
   - enabled: 1
+    path: Assets/Scenes/DarkWorld.unity
+    guid: 62339120a3b30fb4cbf4129f44005f9a
+  - enabled: 1
     path: Assets/Scenes/PlatformPhysics.unity
     guid: 16bb5f7d4cd180b4faab03e7a5cf0829
   m_configObjects:
