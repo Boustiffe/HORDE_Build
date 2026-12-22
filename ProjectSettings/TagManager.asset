@@ -23,6 +23,7 @@ TagManager:
   - SiblingDetector
   - Crawler
   - SmokeBomb
+  - BulletWheel
   layers:
   - Default
   - TransparentFX
